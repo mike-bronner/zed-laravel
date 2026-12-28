@@ -15104,12 +15104,7 @@ impl LaravelLanguageServer {
         }
 
         // 10. Inside a validation messages or attributes method (related context)
-        if line_lower.contains("function messages(") || line_lower.contains("function attributes(")
-        {
-            return true;
-        }
-
-        false
+        line_lower.contains("function messages(") || line_lower.contains("function attributes(")
     }
 
     /// Get all config keys from config/*.php files for autocomplete

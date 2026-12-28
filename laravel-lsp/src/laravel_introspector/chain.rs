@@ -975,7 +975,7 @@ fn compute_relationships(
             .body_source
             .as_deref()
             .and_then(first_class_constant_arg)
-            .map(&resolve_class);
+            .map(resolve_class);
 
         out.push(RelationshipInfo {
             method_name: method.name.clone(),

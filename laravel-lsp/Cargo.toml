@@ -90,7 +90,7 @@ rayon = "1"
 # Gated to musl so glibc/macOS/Windows builds keep their known-good
 # system allocators (ripgrep's model).
 [target.'cfg(target_env = "musl")'.dependencies]
-mimalloc = "0.1"
+mimalloc = "3.7"
 
 [build-dependencies]
 # For downloading grammar from GitHub
